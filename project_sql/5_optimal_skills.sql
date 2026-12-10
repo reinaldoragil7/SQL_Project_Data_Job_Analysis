@@ -1,5 +1,5 @@
 /*
-Inquire: What are the most optimal skills to learn (high=demand and high-paying)?
+Inquire: What are the most optimal skills to learn (high-demand and high-paying)?
 - Look for skills in high demand and high average salaries for Data Analyst roles
 - Only consider the remote postions with definied salaries
 - Reason? Focus on skills that give job security (high demand) and also financial benefits (high salaries)
@@ -48,7 +48,7 @@ WHERE
 ORDER BY
     average_salary DESC,
     demand_count DESC
-LIMIT 25;
+LIMIT 30;
 
 
 
@@ -76,4 +76,4 @@ HAVING
 ORDER BY
     average_salary DESC,
     demand_count DESC
-LIMIT 25;
+LIMIT 30;

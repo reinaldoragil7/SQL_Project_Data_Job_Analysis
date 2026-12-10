@@ -1,5 +1,5 @@
 /*
-Inquire: What skills are the most in-demand for Data Analysis jobs?
+Inquire: What skills are the most in-demand for Data Analyst?
 - Join job postings to inner join table similar to query 2
 - Identify the top 5 most in-demand skills for data analyst
 - Reason? deliver the information of top 5 most in-demand skills for data analyst
