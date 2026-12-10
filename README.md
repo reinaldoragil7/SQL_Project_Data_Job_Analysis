@@ -54,7 +54,7 @@ The following insights highlight the top-paying Data Analyst opportunities in 20
 - **Competition for Senior & Domain Talent:** Established organizations across tech, telecom, healthcare, and autonomous mobility compete for experienced or specialized analytics talent with compensation ranging from $189,000 to $336,500 for full-time, remote-friendly roles.
 - **Multi-Channel Sourcing Strategy:** Companies distribute high-paying listings across both broad job boards like Indeed, LinkedIn, and targeted platforms like Y Combinator, Built In NYC, ZipRecruiter, Recruit.net, and Get.It to reach qualified candidates.
 
-![Top Paying Jobs](assets\1_top_pays_job_chart1.png)
+![Top Paying Jobs](/assets/1_top_pays_job_chart1.png)
 *Bar graph visualizing the salary for the top 10 salaries for Data Analysts. Claude.ai generated this graph from my SQL query results*
 
 ### 2. Skills For Top-Paying Job
@@ -97,7 +97,7 @@ The following insights highlight the skills for top 10 highest paying Data Analy
 - **Visualization & Reporting:** **Tableau** stands out as the top visualization tool, supported by **Power BI** and **Excel** for sharing insights and reporting.
 - **Cloud:** Alongside analytical programming, employers also look for cloud and data warehouse skills (such as **Snowflake, AWS, and Azure**).
 
-![Top Paying Jobs Skills](assets\2_top_pays_job_skills_chart.jpeg)
+![Top Paying Jobs Skills](/assets/2_top_pays_job_skills_chart.jpeg)
 *Bar graph visualizing the number of mention skills for the top 10 salaries for Data Analysts. Gemini generated this graph from my SQL query results*
 
 ### 3. In-Demand Skills For Data Analyst
@@ -125,7 +125,7 @@ The following insights highlight the most demanded skills for Data Analyst oppor
 - **Excel** and **Python** are close behind. Traditional spreadsheets still edge out Python, which shows that employers want analysts who are comfortable with everyday tools as well as programming.
 - Visualization tools, **Tableau** and **Power BI**, also make the top five. Presenting data in dashboards matters nearly as much as processing it. 
 
-![Most Demanded Skills](assets\3_most-demanded_skills_chart.png)
+![Most Demanded Skills](/assets/3_most-demanded_skills_chart.png)
 *Column graph visualizing the top 5 most demanded skills for Data Analysts. Claude.ai generated this graph from my SQL query results*
 
 ### 4. Top Skills By Salary
@@ -154,7 +154,7 @@ The following insights highlight the top skills by salary for Data Analyst oppor
 - **Python libraries for data science rank consistently high. Pandas, NumPy, Jupyter, and scikit-learn** all appear, along with AI platforms like DataRobot and Watson. Skills around Python are both in high demand and well paid.
 - **Development and collaboration tools are also required. Bitbucket, GitLab, Jenkins,** and **Linux** suggest that analysts who understand version control and software-engineering workflows are worth more. Two programming languages, **Swift** and **Go**, also make the list, which shows that coding skills beyond **SQL** and **Python** are rewarded as well.
 
-![Top SKills By Salary](assets\4_top-skills_by_salary_chart.png)
+![Top SKills By Salary](/assets/4_top-skills_by_salary_chart.png)
 *Treemap graph visualizing the top skills by salary for Data Analysts. Claude.ai generated this graph from my SQL query results*
 
 ### 5. Most Optimal Skills
